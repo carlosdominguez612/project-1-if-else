@@ -1,14 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BranchesTreeState">
+    <expand>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="GROUP_NODE:origin" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </expand>
+    <select />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Renumber test file name">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/week_1/Question_4_Mail_Prices.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_1/Question_4_Mail_Prices.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_1_MilesFromMCTC_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_1_MilesFromMCTC_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_2_QuizQuestion_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_2_QuizQuestion_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_3_NASAAstronaut_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_3_NASAAstronaut_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_4_MailPrices_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_4_MailPrices_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_6_Windows10Upgrade_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_6_Windows10Upgrade_Test.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,7 +65,7 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="/usr/local/apache-maven-3.3.9" />
+        <option name="mavenHome" value="$APPLICATION_HOME_DIR$/plugins/maven/lib/maven3" />
       </MavenGeneralSettings>
     </option>
   </component>
@@ -98,7 +113,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.Question_4_MailPrices_Test">
+  <component name="RunManager" selected="Application.Question_1_Miles_From_MCTC">
     <configuration default="true" type="Applet">
       <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
       <method v="2">
@@ -373,14 +388,15 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Question_1_Miles_From_MCTC" />
         <item itemvalue="JUnit.Question_4_MailPrices_Test" />
         <item itemvalue="Application.Question_2_Quiz_Question" />
-        <item itemvalue="Application.Question_1_Miles_From_MCTC" />
         <item itemvalue="Application.Question_5_Quiz_Question" />
         <item itemvalue="JUnit.Question_5_QuizQuestion_Test.testQuizChecker" />
       </list>
     </recent_temporary>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
     <configuration />
   </component>
@@ -411,7 +427,10 @@
       <workItem from="1566491282146" duration="94000" />
       <workItem from="1566491458114" duration="159000" />
       <workItem from="1600098229032" duration="50000" />
-      <workItem from="1603924296050" duration="293000" />
+      <workItem from="1603924296050" duration="357000" />
+      <workItem from="1612283878272" duration="213000" />
+      <workItem from="1613672360712" duration="1000" />
+      <workItem from="1629479132138" duration="24000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -595,11 +614,32 @@
       <option name="project" value="LOCAL" />
       <updated>1566491612051</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="cleanup, consistent naming for constants">
+      <created>1603924614160</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1603924614160</updated>
+    </task>
+    <task id="LOCAL-00028" summary="workspace">
+      <created>1603924640375</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1603924640375</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Include link to relevant part of ebook">
+      <created>1612284036072</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1612284036072</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="2" />
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -641,7 +681,16 @@
     <MESSAGE value="Initial file open" />
     <MESSAGE value="Java 11" />
     <MESSAGE value="Renumber test file name" />
-    <option name="LAST_COMMIT_MESSAGE" value="Renumber test file name" />
+    <MESSAGE value="cleanup, consistent naming for constants" />
+    <MESSAGE value="workspace" />
+    <MESSAGE value="Include link to relevant part of ebook" />
+    <option name="LAST_COMMIT_MESSAGE" value="Include link to relevant part of ebook" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="191" y="23" key="#Project_Structure" timestamp="1629479155283">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state x="191" y="23" key="#Project_Structure/0.23.1440.877@0.23.1440.877" timestamp="1629479155283" />
   </component>
   <component name="antWorkspaceConfiguration">
     <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />
