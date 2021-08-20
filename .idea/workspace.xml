@@ -89,11 +89,12 @@
     <property name="dynamic.classpath" value="false" />
     <property name="js-jscs-nodeInterpreter" value="/usr/local/bin/node" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_package_manager_path" value="npm" />
     <property name="options.lastSelected" value="MavenSettings" />
     <property name="options.splitter.details.proportions" value="0.2" />
     <property name="options.splitter.main.proportions" value="0.3" />
     <property name="project.structure.last.edited" value="Project" />
-    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
     <property name="recentsLimit" value="5" />
   </component>
@@ -113,7 +114,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Question_1_Miles_From_MCTC">
+  <component name="RunManager" selected="JUnit.week_1 in Java Auto Grader Wk 1">
     <configuration default="true" type="Applet">
       <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
       <method v="2">
@@ -324,7 +325,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Question_5_QuizQuestion_Test.testQuizChecker" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="week_1 in Java Auto Grader Wk 1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java Auto Grader Wk 1" />
       <extension name="coverage">
         <pattern>
@@ -333,16 +341,7 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="week_1" />
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_5_QuizQuestion_Test" />
-      <option name="METHOD_NAME" value="testQuizChecker" />
-      <option name="TEST_OBJECT" value="method" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="JUnit" factoryName="JUnit">
-      <option name="TEST_OBJECT" value="class" />
+      <option name="TEST_OBJECT" value="package" />
       <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -383,16 +382,16 @@
       <item itemvalue="Application.Question_5_Quiz_Question" />
       <item itemvalue="Application.Question_1_Miles_From_MCTC" />
       <item itemvalue="Application.Question_2_Quiz_Question" />
-      <item itemvalue="JUnit.Question_5_QuizQuestion_Test.testQuizChecker" />
       <item itemvalue="JUnit.Question_4_MailPrices_Test" />
+      <item itemvalue="JUnit.week_1 in Java Auto Grader Wk 1" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.week_1 in Java Auto Grader Wk 1" />
         <item itemvalue="Application.Question_1_Miles_From_MCTC" />
         <item itemvalue="JUnit.Question_4_MailPrices_Test" />
         <item itemvalue="Application.Question_2_Quiz_Question" />
         <item itemvalue="Application.Question_5_Quiz_Question" />
-        <item itemvalue="JUnit.Question_5_QuizQuestion_Test.testQuizChecker" />
       </list>
     </recent_temporary>
   </component>
@@ -430,7 +429,7 @@
       <workItem from="1603924296050" duration="357000" />
       <workItem from="1612283878272" duration="213000" />
       <workItem from="1613672360712" duration="1000" />
-      <workItem from="1629479132138" duration="24000" />
+      <workItem from="1629479132138" duration="700000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -691,6 +690,26 @@
       <screen x="0" y="23" width="1440" height="877" />
     </state>
     <state x="191" y="23" key="#Project_Structure/0.23.1440.877@0.23.1440.877" timestamp="1629479155283" />
+    <state width="1278" height="153" key="GridCell.Tab.0.bottom" timestamp="1629479176917">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state width="1278" height="153" key="GridCell.Tab.0.bottom/0.23.1440.877@0.23.1440.877" timestamp="1629479176917" />
+    <state width="1278" height="153" key="GridCell.Tab.0.center" timestamp="1629479176916">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state width="1278" height="153" key="GridCell.Tab.0.center/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
+    <state width="1278" height="153" key="GridCell.Tab.0.left" timestamp="1629479176916">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state width="1278" height="153" key="GridCell.Tab.0.left/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
+    <state width="1278" height="153" key="GridCell.Tab.0.right" timestamp="1629479176916">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state width="1278" height="153" key="GridCell.Tab.0.right/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
+    <state x="191" y="23" key="SettingsEditor" timestamp="1629479971470">
+      <screen x="0" y="23" width="1440" height="877" />
+    </state>
+    <state x="191" y="23" key="SettingsEditor/0.23.1440.877@0.23.1440.877" timestamp="1629479971470" />
   </component>
   <component name="antWorkspaceConfiguration">
     <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />
