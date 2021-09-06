@@ -34,9 +34,9 @@ public class Question_5_Parcel_Delivery {
         
         if (canShip) {
             double price = calculatePrice(weight);
-            System.out.println(String.format("It will cost %.2f to send your %.2f pound parcel", price, weight));
+            System.out.printf("It will cost %.2f to send your %.2f pound parcel.", price, weight);
         } else {
-            System.out.printf("A parcel with weight %f can't be shipped.", weight);
+            System.out.printf("A parcel that weighs %.2f pounds can't be shipped.", weight);
         }
     }
     

@@ -12,22 +12,32 @@ public class Question_5_ParcelDelivery_Test {
     
     @Test(timeout=3000)
     public void testCanShip() {
-        
-        // Some valid weights
-        assertTrue(canShip(0.1));
-        assertTrue(canShip(10));
-        assertTrue(canShip(30));
-        
-        
-        assertFalse("-1 should not be a valid weight for a parcel", canShip(-1));
-        assertFalse("0 should not be a valid weight for a parcel", canShip(0));
-        assertFalse("The parcel's weight should not exceed MAX_WEIGHT.  Use the MAX_WEIGHT variable in your method.", canShip(Question_5_Parcel_Delivery.MAX_WEIGHT + 1));
-        
-        // Checking if the code uses the MAX_WEIGHT variable
-        Question_5_Parcel_Delivery.MAX_WEIGHT = 10;
-        assertFalse("The parcel's weight should not exceed MAX_WEIGHT. Use the MAX_WEIGHT variable in your method.", canShip(Question_5_Parcel_Delivery.MAX_WEIGHT + 5));
-        
+
+        // Some valid weights, assuming max is 30
+        assertTrue("A parcel weighing 0.1 can be shipped. Return true when the canShip method is called with 0.1", canShip(0.1));
+        assertTrue("A parcel weighing 10 can be shipped. Return true when the canShip method is called with 10", canShip(10));
+        assertTrue("A parcel weighing 30 can be shipped. Return true when the canShip method is called with 30", canShip(30));
+
+
+        assertFalse("-1 should not be a valid weight for a parcel. Return false when the canShip method is called with -1", canShip(-1));
+        assertFalse("0 should not be a valid weight for a parcel. Return false when the canShip method is called with 0", canShip(0));
+        assertFalse("The parcel's weight should not exceed MAX_WEIGHT.  Use the MAX_WEIGHT variable in your method.",
+                canShip(Question_5_Parcel_Delivery.MAX_WEIGHT + 0.1));
+
     }
+
+    @Test(timeout=3000)
+    public void testCanShipUsesMAX_WEIGHT() {
+
+        double maxWeightHolder = Question_5_Parcel_Delivery.MAX_WEIGHT;
+        Question_5_Parcel_Delivery.MAX_WEIGHT = 10;
+        assertFalse("The parcel's weight should not exceed MAX_WEIGHT. Use the global MAX_WEIGHT variable in your method.",
+                canShip(Question_5_Parcel_Delivery.MAX_WEIGHT + 0.1));
+
+        Question_5_Parcel_Delivery.MAX_WEIGHT = maxWeightHolder;
+
+    }
+
     
     @Test(timeout=3000)
     public void testCalculatePrice() {
