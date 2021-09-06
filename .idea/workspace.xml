@@ -114,7 +114,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.week_1 in Java Auto Grader Wk 1">
+  <component name="RunManager" selected="JUnit.Question_2_QuizQuestion_Test.testQuizChecker">
     <configuration default="true" type="Applet">
       <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
       <method v="2">
@@ -236,22 +236,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Question_2_Quiz_Question" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_2_Quiz_Question" />
-      <module name="Java Auto Grader Wk 1" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Question_5_Quiz_Question" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_5_Quiz_Question" />
+    <configuration name="Question_5_Parcel_Delivery" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="week_1.Question_5_Parcel_Delivery" />
       <module name="Java Auto Grader Wk 1" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <extension name="coverage">
@@ -309,7 +295,7 @@
       <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
       <method v="2" />
     </configuration>
-    <configuration name="Question_4_MailPrices_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="Question_2_QuizQuestion_Test.testQuizChecker" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java Auto Grader Wk 1" />
       <extension name="coverage">
         <pattern>
@@ -318,7 +304,24 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="week_1" />
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_4_MailPrices_Test" />
+      <option name="MAIN_CLASS_NAME" value="week_1.Question_2_QuizQuestion_Test" />
+      <option name="METHOD_NAME" value="testQuizChecker" />
+      <option name="TEST_OBJECT" value="method" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Question_5_ParcelDelivery_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java Auto Grader Wk 1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="week_1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="week_1" />
+      <option name="MAIN_CLASS_NAME" value="week_1.Question_5_ParcelDelivery_Test" />
       <option name="TEST_OBJECT" value="class" />
       <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
       <method v="2">
@@ -379,19 +382,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.Question_5_Quiz_Question" />
       <item itemvalue="Application.Question_1_Miles_From_MCTC" />
-      <item itemvalue="Application.Question_2_Quiz_Question" />
-      <item itemvalue="JUnit.Question_4_MailPrices_Test" />
       <item itemvalue="JUnit.week_1 in Java Auto Grader Wk 1" />
+      <item itemvalue="JUnit.Question_5_ParcelDelivery_Test" />
+      <item itemvalue="Application.Question_5_Parcel_Delivery" />
+      <item itemvalue="JUnit.Question_2_QuizQuestion_Test.testQuizChecker" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.Question_2_QuizQuestion_Test.testQuizChecker" />
+        <item itemvalue="Application.Question_5_Parcel_Delivery" />
+        <item itemvalue="JUnit.Question_5_ParcelDelivery_Test" />
         <item itemvalue="JUnit.week_1 in Java Auto Grader Wk 1" />
         <item itemvalue="Application.Question_1_Miles_From_MCTC" />
-        <item itemvalue="JUnit.Question_4_MailPrices_Test" />
-        <item itemvalue="Application.Question_2_Quiz_Question" />
-        <item itemvalue="Application.Question_5_Quiz_Question" />
       </list>
     </recent_temporary>
   </component>
@@ -429,7 +432,8 @@
       <workItem from="1603924296050" duration="357000" />
       <workItem from="1612283878272" duration="213000" />
       <workItem from="1613672360712" duration="1000" />
-      <workItem from="1629479132138" duration="700000" />
+      <workItem from="1629479132138" duration="788000" />
+      <workItem from="1630949045998" duration="1051000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -634,7 +638,21 @@
       <option name="project" value="LOCAL" />
       <updated>1612284036072</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="New quiz question">
+      <created>1630950052830</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1630950052830</updated>
+    </task>
+    <task id="LOCAL-00031" summary="test fail methods, be consistent with format strings">
+      <created>1630950072751</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1630950072751</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -683,29 +701,31 @@
     <MESSAGE value="cleanup, consistent naming for constants" />
     <MESSAGE value="workspace" />
     <MESSAGE value="Include link to relevant part of ebook" />
-    <option name="LAST_COMMIT_MESSAGE" value="Include link to relevant part of ebook" />
+    <MESSAGE value="New quiz question" />
+    <MESSAGE value="test fail methods, be consistent with format strings" />
+    <option name="LAST_COMMIT_MESSAGE" value="test fail methods, be consistent with format strings" />
   </component>
   <component name="WindowStateProjectService">
     <state x="191" y="23" key="#Project_Structure" timestamp="1629479155283">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
     <state x="191" y="23" key="#Project_Structure/0.23.1440.877@0.23.1440.877" timestamp="1629479155283" />
-    <state width="1278" height="153" key="GridCell.Tab.0.bottom" timestamp="1629479176917">
+    <state width="1355" height="13" key="GridCell.Tab.0.bottom" timestamp="1630949892656">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1278" height="153" key="GridCell.Tab.0.bottom/0.23.1440.877@0.23.1440.877" timestamp="1629479176917" />
-    <state width="1278" height="153" key="GridCell.Tab.0.center" timestamp="1629479176916">
+    <state width="1355" height="13" key="GridCell.Tab.0.bottom/0.23.1440.877@0.23.1440.877" timestamp="1630949892656" />
+    <state width="1355" height="13" key="GridCell.Tab.0.center" timestamp="1630949892655">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1278" height="153" key="GridCell.Tab.0.center/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
-    <state width="1278" height="153" key="GridCell.Tab.0.left" timestamp="1629479176916">
+    <state width="1355" height="13" key="GridCell.Tab.0.center/0.23.1440.877@0.23.1440.877" timestamp="1630949892655" />
+    <state width="1355" height="13" key="GridCell.Tab.0.left" timestamp="1630949892655">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1278" height="153" key="GridCell.Tab.0.left/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
-    <state width="1278" height="153" key="GridCell.Tab.0.right" timestamp="1629479176916">
+    <state width="1355" height="13" key="GridCell.Tab.0.left/0.23.1440.877@0.23.1440.877" timestamp="1630949892655" />
+    <state width="1355" height="13" key="GridCell.Tab.0.right" timestamp="1630949892656">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1278" height="153" key="GridCell.Tab.0.right/0.23.1440.877@0.23.1440.877" timestamp="1629479176916" />
+    <state width="1355" height="13" key="GridCell.Tab.0.right/0.23.1440.877@0.23.1440.877" timestamp="1630949892656" />
     <state x="191" y="23" key="SettingsEditor" timestamp="1629479971470">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
