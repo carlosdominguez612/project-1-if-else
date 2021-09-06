@@ -11,13 +11,13 @@ public class Question_2_QuizQuestion_Test {
     @Test(timeout=3000)
     public void testQuizChecker() {
         
-        String msg = "Return true if the answer is \"Bill Gates\" in any letter case.  " +
+        String msg = "Return true if the answer is \"Pong\" in any letter case. " +
                 "\nIf the answer is anything else, return false. " +
-                "\nIn this test, the checkAnswer() method was called with the String \"%s\" and was expected to return %b, but it returned %b";
+                "\nIn this test, the checkAnswer() method was called with the String \"%s\" and was expected to return %b, but it returned %b.";
         
-        String[] correctAnswers = { "Bill Gates", "BILL Gates", "bill gates", "bIlL gAtEs"};
+        String[] correctAnswers = { "Pong", "PONG", "pOnG", "pong"};
         
-        String[] incorrectAnswers = { "Bill  Gates", "Linus Torvalds", "Steve Wozniak", "wsfdgdgwersve"};
+        String[] incorrectAnswers = { "Asteroids", "qwerty", "P o n g", "Breakout", "tetris"};
         
         for (String answer : correctAnswers) {
             assertTrue(String.format(msg, answer, true, false), checkAnswer(answer));

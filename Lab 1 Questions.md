@@ -18,7 +18,7 @@ Use if – else if – else statements.
        
 Finish the checkAnswer method that correctly identifies if the answer to the quiz question is correct.
 
-Hint: the answer is Bill Gates.
+Hint: the answer is in the comment at the top of the code file. 
     
     
 ### 3. NASA Astronaut
@@ -28,7 +28,7 @@ are not too tall to fit in the spaceship, but are tall enough to can reach all t
 
 You also need to be able to swim at least 75 yards when you make a water landing on return to earth.
 
-Write a program to ask the user questions about their height and swimming ability,
+Finish this program to ask the user questions about their height and swimming ability,
 and then use conditional statements to determine if they have potential as a NASA astronaut.
 
 There are many ways of doing this too - once you've written and tested a solution,
@@ -45,13 +45,12 @@ the type of letter that can't be processed by their mail-sorting machines.
 Rectangular letters can be processed by machine. Square, circular or other shaped letters can't be processed by machine.
 Letters must be flat to be processed by machine. Letters that are not flat (with bumps or have a curved shape) can't be processed by machine.
 
-Write a letter mailing price calculating program.
+Finish the letter mailing price calculating program.
 
-Ask the user what shape their letter is - rectangular or not
-Ask the user if their letter is flat or not
+Ask the user what shape their letter is - rectangular or not.
+Ask the user if their letter is flat or not.
 
 Calculate and display the cost to mail the letter.
-
   
 ### 5. Parcel Delivery
 
