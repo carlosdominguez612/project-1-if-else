@@ -24,10 +24,10 @@ import static input.InputUtils.yesNoInput;
 
 public class Question_4_Mail_Prices {
 
-    // Some global constants. Use these variables in the calculateStampPrice method
-    // Convention is to use uppercase names for final (constant) variables.
-    public final static int MACHINABLE_LETTER_PRICE = 49;
-    public final static int NON_MACHINABLE_SURCHARGE = 21;
+    // TODO Use these values in the calculateStampPrice method to
+    //  calculate the total price to mail the letter.
+    public static int MACHINABLE_LETTER_PRICE = 49;
+    public static int NON_MACHINABLE_SURCHARGE = 21;
 
 
     public static void main(String[] args) {
@@ -50,8 +50,10 @@ public class Question_4_Mail_Prices {
     public static int calculateStampPrice(boolean isRectangle, boolean isFlat) {
 
         /* TODO Calculate and return the price, in cents, to mail the letter.
-        * Use the two boolean variables isRectangle and isFlat to figure out the cost.
-        * Use the MACHINABLE_LETTER_PRICE and NON_MACHINABLE_SURCHARGE constants declared above.
+        * Use the two boolean paramter variables, isRectangle and isFlat to figure out the price.
+        * Use the MACHINABLE_LETTER_PRICE and NON_MACHINABLE_SURCHARGE variables declared
+        * at the top of the file, which contain the current prices for mailing machinable letters,
+        * and the current non-machinable surcharge.
         */
 
         //TODO delete this line and replace with your own code

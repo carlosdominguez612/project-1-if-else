@@ -36,10 +36,10 @@ public class Question_5_ParcelDelivery_Test {
                 canShip(Question_5_Parcel_Delivery.MAX_WEIGHT + 0.1));
 
         Question_5_Parcel_Delivery.MAX_WEIGHT = 100;
-        assertTrue("A parcel can be shipped if it's weight is less than or equal to MAX_WEIGHT. Use the global MAX_WEIGHT variable in your method.",
+        assertTrue("A parcel can be shipped if its weight is less than or equal to MAX_WEIGHT. Use the global MAX_WEIGHT variable in your method.",
                 canShip(Question_5_Parcel_Delivery.MAX_WEIGHT - 0.1));
 
-        assertTrue("A parcel can be shipped if it's weight is less than or equal to MAX_WEIGHT. Use the global MAX_WEIGHT variable in your method.",
+        assertTrue("A parcel can be shipped if its weight is less than or equal to MAX_WEIGHT. Use the global MAX_WEIGHT variable in your method.",
                 canShip(Question_5_Parcel_Delivery.MAX_WEIGHT));
 
         Question_5_Parcel_Delivery.MAX_WEIGHT = maxWeightHolder;
