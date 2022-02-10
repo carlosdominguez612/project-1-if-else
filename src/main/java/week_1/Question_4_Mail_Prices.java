@@ -1,6 +1,5 @@
 package week_1;
 
-import static input.InputUtils.doubleInput;
 import static input.InputUtils.yesNoInput;
 
 /**
@@ -9,8 +8,11 @@ import static input.InputUtils.yesNoInput;
  USPS charges an extra 21c to mail a non-machinable letter,
  the type of letter that can't be processed by their mail-sorting machines.
 
- Rectangular letters can be processed by machine. Square, circular or other shaped letters can't be processed by machine.
- Letters must be flat to be processed by machine. Letters that are not flat (with bumps or have a curved shape) can't be processed by machine.
+ Rectangular letters can be processed by machine. Square, circular or other
+ shaped letters can't be processed by machine.
+
+ Letters must be flat to be processed by machine. Letters that are not flat
+ (with bumps or have a curved shape) can't be processed by machine.
 
  Write a letter mailing price calculating program.
 
@@ -50,7 +52,7 @@ public class Question_4_Mail_Prices {
     public static int calculateStampPrice(boolean isRectangle, boolean isFlat) {
 
         /* TODO Calculate and return the price, in cents, to mail the letter.
-        * Use the two boolean paramter variables, isRectangle and isFlat to figure out the price.
+        * Use the two boolean parameter variables, isRectangle and isFlat to figure out the price.
         * Use the MACHINABLE_LETTER_PRICE and NON_MACHINABLE_SURCHARGE variables declared
         * at the top of the file, which contain the current prices for mailing machinable letters,
         * and the current non-machinable surcharge.

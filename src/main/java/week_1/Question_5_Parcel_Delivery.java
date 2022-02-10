@@ -14,9 +14,12 @@ import static input.InputUtils.doubleInput;
  
  So, a parcel that weighs 17 pounds will cost $1.55 x 17 = $26.35.
  
- Write a program that asks the user for the weight of a parcel and displays whether it can be shipped, and what it will cost.
+ Write a program that asks the user for the weight of a parcel and displays
+ whether it can be shipped, and what it will cost.
  
- Optional extra: the most obvious solution to this problem uses if statements for the price bands. Can you think of a different way?  Hint – loops and arrays of price and max weights for price?
+ Optional extra: the most obvious solution to this problem uses if statements
+ for the price bands. Can you think of a different way?
+ Hint – loops and arrays of price and max weights for price?
  
  */
 

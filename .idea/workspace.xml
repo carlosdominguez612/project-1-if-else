@@ -24,10 +24,7 @@
   <component name="ChangeListManager">
     <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Renumber test file name">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_3_NASAAstronaut_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_3_NASAAstronaut_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_4_MailPrices_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_4_MailPrices_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_5_ParcelDelivery_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_5_ParcelDelivery_Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/week_1/Question_6_Windows10Upgrade_Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/week_1/Question_6_Windows10Upgrade_Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/week_1/Question_4_Mail_Prices.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_1/Question_4_Mail_Prices.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -446,7 +443,8 @@
       <workItem from="1631638261111" duration="1749000" />
       <workItem from="1631643986482" duration="1637000" />
       <workItem from="1631713606818" duration="234000" />
-      <workItem from="1633011427648" duration="1103000" />
+      <workItem from="1633011427648" duration="1504000" />
+      <workItem from="1644532948874" duration="709000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -679,7 +677,14 @@
       <option name="project" value="LOCAL" />
       <updated>1631639769167</updated>
     </task>
-    <option name="localTasksCounter" value="34" />
+    <task id="LOCAL-00034" summary="Split tests into more smaller tests, ensure using global variables in code">
+      <created>1633012847595</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1633012847595</updated>
+    </task>
+    <option name="localTasksCounter" value="35" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -731,37 +736,49 @@
     <MESSAGE value="test fail methods, be consistent with format strings" />
     <MESSAGE value="workspace" />
     <MESSAGE value="Clarify instructions, provide example, more tests for non-integer weights and larger example MAX_WEIGHT" />
-    <option name="LAST_COMMIT_MESSAGE" value="Clarify instructions, provide example, more tests for non-integer weights and larger example MAX_WEIGHT" />
+    <MESSAGE value="Split tests into more smaller tests, ensure using global variables in code" />
+    <option name="LAST_COMMIT_MESSAGE" value="Split tests into more smaller tests, ensure using global variables in code" />
   </component>
   <component name="WindowStateProjectService">
     <state x="191" y="23" key="#Project_Structure" timestamp="1629479155283">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
     <state x="191" y="23" key="#Project_Structure/0.23.1440.877@0.23.1440.877" timestamp="1629479155283" />
-    <state width="1189" height="188" key="GridCell.Tab.0.bottom" timestamp="1633012694076">
+    <state width="1189" height="188" key="GridCell.Tab.0.bottom" timestamp="1633012933247">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1189" height="188" key="GridCell.Tab.0.bottom/0.23.1440.877@0.23.1440.877" timestamp="1633012694076" />
-    <state width="1189" height="188" key="GridCell.Tab.0.center" timestamp="1633012694075">
+    <state width="1189" height="188" key="GridCell.Tab.0.bottom/0.23.1440.877@0.23.1440.877" timestamp="1633012933247" />
+    <state width="1189" height="188" key="GridCell.Tab.0.center" timestamp="1633012933247">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1189" height="188" key="GridCell.Tab.0.center/0.23.1440.877@0.23.1440.877" timestamp="1633012694075" />
-    <state width="1189" height="188" key="GridCell.Tab.0.left" timestamp="1633012694075">
+    <state width="1189" height="188" key="GridCell.Tab.0.center/0.23.1440.877@0.23.1440.877" timestamp="1633012933247" />
+    <state width="1189" height="188" key="GridCell.Tab.0.left" timestamp="1633012933246">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1189" height="188" key="GridCell.Tab.0.left/0.23.1440.877@0.23.1440.877" timestamp="1633012694075" />
-    <state width="1189" height="188" key="GridCell.Tab.0.right" timestamp="1633012694076">
+    <state width="1189" height="188" key="GridCell.Tab.0.left/0.23.1440.877@0.23.1440.877" timestamp="1633012933246" />
+    <state width="1189" height="188" key="GridCell.Tab.0.right" timestamp="1633012933247">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state width="1189" height="188" key="GridCell.Tab.0.right/0.23.1440.877@0.23.1440.877" timestamp="1633012694076" />
+    <state width="1189" height="188" key="GridCell.Tab.0.right/0.23.1440.877@0.23.1440.877" timestamp="1633012933247" />
     <state x="191" y="23" key="SettingsEditor" timestamp="1629479971470">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
     <state x="191" y="23" key="SettingsEditor/0.23.1440.877@0.23.1440.877" timestamp="1629479971470" />
-    <state x="298" y="162" key="Vcs.Push.Dialog.v2" timestamp="1630950107417">
+    <state x="298" y="162" key="Vcs.Push.Dialog.v2" timestamp="1633012881184">
       <screen x="0" y="23" width="1440" height="877" />
     </state>
-    <state x="298" y="162" key="Vcs.Push.Dialog.v2/0.23.1440.877@0.23.1440.877" timestamp="1630950107417" />
+    <state x="298" y="162" key="Vcs.Push.Dialog.v2/0.23.1440.877@0.23.1440.877" timestamp="1633012881184" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/week_1/Question_4_MailPrices_Test.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="antWorkspaceConfiguration">
     <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />
