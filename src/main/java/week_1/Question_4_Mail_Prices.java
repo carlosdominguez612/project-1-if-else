@@ -3,10 +3,11 @@ package week_1;
 import static input.InputUtils.yesNoInput;
 
 /**
- * USPS charges 49c to mail a standard, rectangular letter.
+ * USPS charges 49c to mail a rectangular, flat letter. These letters can
+ be automatically processed by USPS mail-sorting machines.
 
  USPS charges an extra 21c to mail a non-machinable letter,
- the type of letter that can't be processed by their mail-sorting machines.
+ which are letters that can't be processed by their mail-sorting machines.
 
  Rectangular letters can be processed by machine. Square, circular or other
  shaped letters can't be processed by machine.
@@ -16,10 +17,12 @@ import static input.InputUtils.yesNoInput;
 
  Write a letter mailing price calculating program.
 
- Ask the user what shape their letter is - rectangular or not
+ This program asks user what shape their letter is - rectangular or not
  Ask the user if their letter is flat or not
 
- Calculate and display the cost to mail the letter.
+ Finish the method to calculate the cost to mail the letter.
+ Use the two variables MACHINABLE_LETTER_PRICE and NON_MACHINABLE_SURCHARGE
+ in the method.
 
  */
 
