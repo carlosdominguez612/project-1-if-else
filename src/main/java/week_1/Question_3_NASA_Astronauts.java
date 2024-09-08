@@ -44,10 +44,17 @@ public class Question_3_NASA_Astronauts {
         // return false otherwise
 
         // TODO remove this line and replace with your own code
+        // set height and swim distance lower and upper bounds.
+        if (height >= 58 && height <= 76 && swimDistance >= 75) {
+            // will return as true if within bounds
+            return true;
+        } else {
+            // will return as false if outside of bounds
+            return false;
+        }
 
-        return false;
-
-
+        // Another way of doing this
+        //return height >= 58 && height <= 76 && swimDistance >= 75;
     }
 
 }
