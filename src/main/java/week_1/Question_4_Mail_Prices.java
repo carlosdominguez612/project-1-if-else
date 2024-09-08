@@ -1,5 +1,7 @@
 package week_1;
 
+import java.sql.SQLOutput;
+
 import static input.InputUtils.yesNoInput;
 
 /**
@@ -41,12 +43,12 @@ public class Question_4_Mail_Prices {
         boolean isFlat = yesNoInput("Is the letter flat?");
 
         // Calculate price, in cents
-        int price = calculateStampPrice(isRectangular, isFlat);
+        double price = calculateStampPrice(isRectangular, isFlat);
 
-        System.out.println("Your letter will cost " + price + " cents to mail.");
+        //System.out.println("Your letter will cost " + price + " cents to mail.");
 
         // Optional - if preferred, display the price as dollars and cents.
-
+        System.out.printf("Your letter will cost $%.2f cents.", price/100);
     }
 
 
