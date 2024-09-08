@@ -34,10 +34,17 @@ public class Question_1_Miles_From_MCTC {
         // Return  "You live more than 10 miles from MCTC" if they live more than 10 miles away,
         // Return  "You live exactly 10 miles from MCTC" if they live exactly 10 miles away,
         // Return  "You live less than 10 miles from MCTC" if they live less than 10 miles away.
-        
-        return null; // TODO delete this line and replace with your code.
+
+        // Use an if statement to decide if more than 10 miles
+        if (miles > 10) {
+            return "You live more than 10 miles from MCTC"; // return a string
+        } else if (miles == 10) {   // this will be checked if not more than 10
+            return "You live exactly 10 miles from MCTC";   // return this string
+        } else {    // this will run if not more than 10 and not equal to 10.
+            return "You live less than 10 miles from MCTC";
+        }
+
+        // note - make sura all choices return a value.
     }
-    
-    
 }
 
