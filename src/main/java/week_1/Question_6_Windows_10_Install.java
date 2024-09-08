@@ -46,7 +46,16 @@ public class Question_6_Windows_10_Install {
         // Return false if the computer can't be upgraded.
 
         // TODO remove this line, and replace with your own code.
-        return false;
+
+        // only the exact Strings "Windows 7" OR "Window 8" are accepted
+        /* used one pipe symbol (|) otherwise it ignores the rest of the statement if one of the strings is true */
+        if (currentOS.equals("Windows 7") | currentOS.equals("Windows 8")
+        // must ALSO have a processing speed of 1 or greater AND ram must be 2 or greater
+        && processorSpeed >= 1 && ram >= 2) {
+            return true;
+        } else {
+            return false;
+        }
 
     }
     

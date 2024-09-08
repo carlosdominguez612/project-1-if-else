@@ -22,9 +22,9 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Finished q4 - added the optional code; line 51">
+    <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Finished q5 - did not do optional code :(">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/week_1/Question_5_Parcel_Delivery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_1/Question_5_Parcel_Delivery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/week_1/Question_6_Windows_10_Install.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_1/Question_6_Windows_10_Install.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,10 +99,13 @@
     "Application.Question_3_NASA_Astronauts.executor": "Run",
     "Application.Question_4_Mail_Prices.executor": "Run",
     "Application.Question_5_Parcel_Delivery.executor": "Run",
+    "Application.Question_6_Windows_10_Install.executor": "Run",
     "JUnit.Question_1_MilesFromMCTC_Test.executor": "Run",
     "JUnit.Question_2_QuizQuestion_Test.executor": "Run",
     "JUnit.Question_3_NASAAstronaut_Test.executor": "Run",
     "JUnit.Question_4_MailPrices_Test (1).executor": "Run",
+    "JUnit.Question_5_ParcelDelivery_Test.executor": "Run",
+    "JUnit.Question_6_Windows10Upgrade_Test.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
@@ -131,7 +134,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.Question_5_ParcelDelivery_Test">
+  <component name="RunManager">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -284,22 +287,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Question_1_MilesFromMCTC_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="Java_Auto_Grader" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="week_1" />
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_1_MilesFromMCTC_Test" />
-      <option name="TEST_OBJECT" value="class" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Question_2_QuizQuestion_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java_Auto_Grader" />
       <extension name="coverage">
@@ -364,6 +351,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Question_6_Windows10Upgrade_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java_Auto_Grader" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="week_1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="week_1" />
+      <option name="MAIN_CLASS_NAME" value="week_1.Question_6_Windows10Upgrade_Test" />
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JUnit" factoryName="JUnit">
       <option name="TEST_OBJECT" value="class" />
       <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
@@ -396,19 +399,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="JUnit.Question_1_MilesFromMCTC_Test" />
       <item itemvalue="JUnit.Question_2_QuizQuestion_Test" />
       <item itemvalue="JUnit.Question_3_NASAAstronaut_Test" />
       <item itemvalue="JUnit.Question_4_MailPrices_Test (1)" />
+      <item itemvalue="JUnit.Question_6_Windows10Upgrade_Test" />
       <item itemvalue="JUnit.Question_5_ParcelDelivery_Test" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.Question_6_Windows10Upgrade_Test" />
         <item itemvalue="JUnit.Question_5_ParcelDelivery_Test" />
         <item itemvalue="JUnit.Question_4_MailPrices_Test (1)" />
         <item itemvalue="JUnit.Question_3_NASAAstronaut_Test" />
         <item itemvalue="JUnit.Question_2_QuizQuestion_Test" />
-        <item itemvalue="JUnit.Question_1_MilesFromMCTC_Test" />
       </list>
     </recent_temporary>
   </component>
@@ -462,7 +465,7 @@
       <workItem from="1633011427648" duration="1504000" />
       <workItem from="1644532948874" duration="709000" />
       <workItem from="1725778303568" duration="162000" />
-      <workItem from="1725778692609" duration="6291000" />
+      <workItem from="1725778692609" duration="7749000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -742,7 +745,15 @@
       <option name="project" value="LOCAL" />
       <updated>1725783316640</updated>
     </task>
-    <option name="localTasksCounter" value="40" />
+    <task id="LOCAL-00040" summary="Finished q5 - did not do optional code :(">
+      <option name="closed" value="true" />
+      <created>1725785105320</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1725785105320</updated>
+    </task>
+    <option name="localTasksCounter" value="41" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -769,7 +780,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="Question 0" />
     <MESSAGE value="Added questions from lab 2 and 0" />
     <MESSAGE value="grades JSON" />
     <MESSAGE value="Tidying instructions, grades, test messages" />
@@ -794,7 +804,8 @@
     <MESSAGE value="Finished q3" />
     <MESSAGE value="Finished q4" />
     <MESSAGE value="Finished q4 - added the optional code; line 51" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished q4 - added the optional code; line 51" />
+    <MESSAGE value="Finished q5 - did not do optional code :(" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished q5 - did not do optional code :(" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
