@@ -49,7 +49,14 @@ public class Question_5_Parcel_Delivery {
         // TODO return false if parcel weight is more than MAX_WEIGHT. Use the MAX_WEIGHT variable in this code
         // TODO return true if the parcel weight is more than 0 and less than or equal to MAX_WEIGHT. Use the MAX_WEIGHT variable in this code
 
-        return false;  // Replace this with your code
+        // setting lower and upper bounds
+        if (weight > 0 && weight <= MAX_WEIGHT) {
+            // returning as true if within bounds
+            return true;
+        } else {
+            // returning as false if outside of bounds
+            return false;
+        }
     }
     
     
@@ -67,9 +74,17 @@ public class Question_5_Parcel_Delivery {
         // For example, for a 15 pound parcel, the weight variable will be 15. The price rate is 1.55 per pound (up to and including 20 pounds)
         // So the price is 15 * 1.55 = 23.25.
 
-        return 0;  // Replace this with your code
+        if (weight > 0 && weight <= 10){ // Calculate if greater than 0 and less than or equal to 10
+            return weight * 2.15;
+        } else if (weight > 10 && weight <= 20) { // Calculate if greater than 10 and less than or equal to 20
+            return weight * 1.55;
+        } else if (weight > 20 && weight <= 30) { // Calculate if greater than 20 and less than or equal to 30
+            return weight * 1.15;
+        } else { // Any other weight will return 0
+            return 0;
+        }
+
+        //return 0;  // Replace this with your code
 
     }
-    
-    
 }
