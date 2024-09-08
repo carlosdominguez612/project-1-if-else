@@ -62,11 +62,16 @@ public class Question_4_Mail_Prices {
         */
 
         //TODO delete this line and replace with your own code
-        return 0;   // This is the wrong answer, but Java requires us to return something.
 
+        if (isRectangle && isFlat) { //TRUE
+            // 49 cents will return if both answers are yes or y.
+            return MACHINABLE_LETTER_PRICE;
+        } else { //FALSE
+            // 70 cents will return if either of the questions is answered with no or n
+            // 49 + 21 = 70
+            return MACHINABLE_LETTER_PRICE + NON_MACHINABLE_SURCHARGE;
+        }
     }
-    
-  
 }
 
 
