@@ -22,9 +22,8 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Finished q5 - did not do optional code :(">
+    <list default="true" id="f843e1bd-82f4-4db8-bae4-5443586cd734" name="Default" comment="Finished q6">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/week_1/Question_6_Windows_10_Install.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/week_1/Question_6_Windows_10_Install.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,32 +91,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Question_1_Miles_From_MCTC.executor": "Run",
-    "Application.Question_2_Quiz_Question.executor": "Run",
-    "Application.Question_3_NASA_Astronauts.executor": "Run",
-    "Application.Question_4_Mail_Prices.executor": "Run",
-    "Application.Question_5_Parcel_Delivery.executor": "Run",
-    "Application.Question_6_Windows_10_Install.executor": "Run",
-    "JUnit.Question_1_MilesFromMCTC_Test.executor": "Run",
-    "JUnit.Question_2_QuizQuestion_Test.executor": "Run",
-    "JUnit.Question_3_NASAAstronaut_Test.executor": "Run",
-    "JUnit.Question_4_MailPrices_Test (1).executor": "Run",
-    "JUnit.Question_5_ParcelDelivery_Test.executor": "Run",
-    "JUnit.Question_6_Windows10Upgrade_Test.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/16124/IdeaProjects/lab-1-if-else-da0134xh",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Question_1_Miles_From_MCTC.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_2_Quiz_Question.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_3_NASA_Astronauts.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_4_Mail_Prices.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_5_Parcel_Delivery.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Question_6_Windows_10_Install.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_1_MilesFromMCTC_Test.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_2_QuizQuestion_Test.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_3_NASAAstronaut_Test.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_4_MailPrices_Test (1).executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_5_ParcelDelivery_Test.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Question_6_Windows10Upgrade_Test.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/16124/IdeaProjects/lab-1-if-else-da0134xh&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateTestDialog.RecentsKey">
       <recent name="week_1" />
@@ -134,7 +133,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="JUnit.Question_2_QuizQuestion_Test">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -465,7 +464,9 @@
       <workItem from="1633011427648" duration="1504000" />
       <workItem from="1644532948874" duration="709000" />
       <workItem from="1725778303568" duration="162000" />
-      <workItem from="1725778692609" duration="7749000" />
+      <workItem from="1725778692609" duration="7882000" />
+      <workItem from="1725820849861" duration="24000" />
+      <workItem from="1726165970500" duration="1575000" />
     </task>
     <task id="LOCAL-00001" summary="Comments">
       <created>1496164236471</created>
@@ -753,7 +754,15 @@
       <option name="project" value="LOCAL" />
       <updated>1725785105320</updated>
     </task>
-    <option name="localTasksCounter" value="41" />
+    <task id="LOCAL-00041" summary="Finished q6">
+      <option name="closed" value="true" />
+      <created>1725786595187</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1725786595187</updated>
+    </task>
+    <option name="localTasksCounter" value="42" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -780,7 +789,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="Added questions from lab 2 and 0" />
     <MESSAGE value="grades JSON" />
     <MESSAGE value="Tidying instructions, grades, test messages" />
     <MESSAGE value="Fix test message error" />
@@ -805,7 +813,8 @@
     <MESSAGE value="Finished q4" />
     <MESSAGE value="Finished q4 - added the optional code; line 51" />
     <MESSAGE value="Finished q5 - did not do optional code :(" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished q5 - did not do optional code :(" />
+    <MESSAGE value="Finished q6" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished q6" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
