@@ -133,7 +133,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.Question_2_QuizQuestion_Test">
+  <component name="RunManager" selected="JUnit.java in Java_Auto_Grader">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android App">
       <option name="DEPLOY" value="true" />
       <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
@@ -286,22 +286,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Question_2_QuizQuestion_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="Java_Auto_Grader" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="week_1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="week_1" />
-      <option name="MAIN_CLASS_NAME" value="week_1.Question_2_QuizQuestion_Test" />
-      <option name="TEST_OBJECT" value="class" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Question_3_NASAAstronaut_Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="Java_Auto_Grader" />
       <extension name="coverage">
@@ -373,6 +357,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="java in Java_Auto_Grader" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Java_Auto_Grader" />
+      <option name="TEST_OBJECT" value="directory" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <dir value="$PROJECT_DIR$/src/test/java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <module name="Java Auto Grader" />
       <method v="2">
@@ -398,7 +391,7 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="JUnit.Question_2_QuizQuestion_Test" />
+      <item itemvalue="JUnit.java in Java_Auto_Grader" />
       <item itemvalue="JUnit.Question_3_NASAAstronaut_Test" />
       <item itemvalue="JUnit.Question_4_MailPrices_Test (1)" />
       <item itemvalue="JUnit.Question_6_Windows10Upgrade_Test" />
@@ -406,11 +399,11 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.java in Java_Auto_Grader" />
         <item itemvalue="JUnit.Question_6_Windows10Upgrade_Test" />
         <item itemvalue="JUnit.Question_5_ParcelDelivery_Test" />
         <item itemvalue="JUnit.Question_4_MailPrices_Test (1)" />
         <item itemvalue="JUnit.Question_3_NASAAstronaut_Test" />
-        <item itemvalue="JUnit.Question_2_QuizQuestion_Test" />
       </list>
     </recent_temporary>
   </component>
